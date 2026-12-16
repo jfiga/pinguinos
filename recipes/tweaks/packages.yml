@@ -29,7 +29,7 @@ modules:
       - chromaprint-tools
       - regionset
       - btop
-    remove:
-      - firefox
-      - firefox-langpacks
-      - nano-default-editor
+    #remove:
+    #  - firefox
+    #  - firefox-langpacks
+    #  - nano-default-editor
